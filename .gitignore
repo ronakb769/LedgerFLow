@@ -1,0 +1,30 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+# Node / React
+node_modules/
+dist/
+build/
+.env
+.env.local
+
+# Docker
+*.log
+
+# IDE
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets (never commit)
+appsettings.Development.json
+appsettings.*.local.json
+*.pfx
+*.pem
